@@ -21,4 +21,4 @@ NSS Club Branch Coordinator, leading 20+ volunteers
 
 [GitHub](https://github.com/Tejaswani97) ·
 [LinkedIn](https://www.linkedin.com/in/tejaswani-chinni-b02409340) ·
-[tejaswani.chinni7@gmail.com](mailto:tejaswanichinni06@gmail.com)
+[tejaswanichinni06@gmail.com](mailto:tejaswanichinni06@gmail.com)
