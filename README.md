@@ -6,7 +6,7 @@
 **Interested in:** distributed systems and cloud computing
 
 ## Currently working on
-- [task-scheduler](https://github.com/YOUR-USERNAME/task-scheduler): a distributed task scheduler in Java, built step by step
+- [task-scheduler](https://github.com/Tejaswani97/task-scheduler): a distributed task scheduler in Java, built step by step
 
 ## Skills
 Java · SQL · JavaScript · HTML · CSS · MySQL · Git
